@@ -197,7 +197,7 @@ def keyframe_prompt(film, kf, refs):
 def shot_prompt(film, shot):
     on = shot["onScreen"]
     absent = [c for c in film["castOrder"] if c not in on]
-    lines = "\n".join(f'{d["who"]} says: "{d["line"]}"' for d in shot["dialogue"])
+    lines = "\n".join(f'{d["who"]} says{" (" + d["how"] + ")" if d.get("how") else ""}: "{d["line"]}"' for d in shot["dialogue"])
     presence = "ON SCREEN — only these characters appear: " + ", ".join(on) + "."
     if absent:
         presence += " NOT present, must not appear: " + ", ".join(absent) + "."

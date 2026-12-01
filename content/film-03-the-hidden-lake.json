@@ -1,0 +1,435 @@
+{
+ "id": "film-03-the-hidden-lake",
+ "title": "The Hidden Lake",
+ "logline": "Pixel and Dame Noble hike to a lake only Knights know — but every photo Pixel sends into the sky is a breadcrumb, and somebody purple is following the trail.",
+ "lessons": [
+  "A photo shows more than you think: the background tells people exactly where you are.",
+  "Photos posted one after another make a trail anyone can follow.",
+  "Share after, not during — when you are home, and with people you know.",
+  "Choosing not to post is a brave, grown-up choice."
+ ],
+ "runtimeSeconds": 150,
+ "shotSeconds": 25,
+ "aspectRatio": "16:9",
+ "resolution": "720p",
+ "imageModel": "fal-ai/nano-banana-pro/edit",
+ "videoModel": "kling/v4/image-to-video",
+ "characters": {
+  "SIR SHIELDY": "https://digitalsafetyknights.org/assets/characters/shieldy.jpg",
+  "PIXEL": "https://digitalsafetyknights.org/assets/characters/pixel.jpg",
+  "GLITCH": "https://digitalsafetyknights.org/assets/characters/glitch.jpg",
+  "BOT": "https://digitalsafetyknights.org/assets/characters/bot.jpg",
+  "SPROUT": "https://digitalsafetyknights.org/assets/characters/sprout.jpg",
+  "DAME NOBLE": "https://digitalsafetyknights.org/assets/characters/dame-noble.jpg"
+ },
+ "castOrder": [
+  "SIR SHIELDY",
+  "PIXEL",
+  "GLITCH",
+  "BOT",
+  "SPROUT",
+  "DAME NOBLE"
+ ],
+ "CAST": {
+  "SIR SHIELDY": "a small, kid-proportioned knight in bright golden armour: a shiny rounded gold helmet topped with a tall yellow feather plume, big warm brown eyes, a glowing yellow lightning-bolt crest on the gold chest plate, a golden cape, dark chainmail under-sleeves and gold boots. Calm, steady, kind leader.",
+  "PIXEL": "an energetic boy with spiky messy brown hair, big brown eyes, rosy cheeks and a huge grin, wearing a teal-and-white hoodie with a game-controller pocket graphic, a teal backpack, olive-khaki jogger trousers and teal-and-white sneakers. Curious and quick.",
+  "GLITCH": "a rounded egg-shaped purple blob creature with two big round eyes with blue-violet irises, thick purple eyebrows, a wide toothy grin, stubby purple arms, thin purple legs with flat feet, and small pink-and-purple pixel cubes floating around his body. A playful trickster — mischievous, never frightening.",
+  "BOT": "a small white-and-silver robot with a smooth rounded head, a tiny antenna ball on top, a dark face visor showing two glowing cyan ring-shaped eyes, a round power-button emblem on the white chest, and thin jointed grey limbs with white armour plates. Speaks flatly and is confidently wrong.",
+  "SPROUT": "a baby knight — a very small chubby toddler with rosy cheeks and big bright eyes, wearing a shiny gold helmet with a crest, tiny gold armour with a small shield emblem, a dark navy cape, navy mittens and navy boots, always holding a small brown teddy bear. Trusting and innocent.",
+  "DAME NOBLE": "a girl knight in rose-gold copper armour with a heart crest on her chest plate, dark hair swept into a side ponytail with a small gold star hairpin, big brown eyes, a navy skirt, dark sparkly leggings, copper boots and a copper cape. Precise, kind — the one who checks things."
+ },
+ "CANONICAL_VOICES": "VOICES (identical in every shot): SIR SHIELDY — warm, calm, steady adult male voice. PIXEL — bright, quick, excited boy's voice. GLITCH — squeaky, sly, playful cartoon-trickster voice. BOT — flat, even, slightly synthetic robot voice. SPROUT — tiny, sweet, very young child's voice. DAME NOBLE — clear, confident, kind girl's voice.",
+ "NO_TEXT_CLAUSE": "CRITICAL: render NO letters, NO words, NO numbers, NO writing, NO signage, NO user-interface text, NO subtitles and NO logos anywhere in the frame. Any screen, popup or sign must show only abstract glowing shapes, colour and light — never characters or digits.",
+ "AUDIO_RULE": "AUDIO: clear lip-synced dialogue, vivid sound effects and ambience as described. NO background music and NO singing in this clip — the score is added afterwards.",
+ "musicModel": "elevenlabs/music/v2.5",
+ "musicLevelDb": -13,
+ "productionNotes": {
+  "method": "Keyframes first; every shot starts and ends on an approved still. One continuous journey: each shot ends where the next begins.",
+  "look": "Stylised Pixar-style characters in near-photoreal real-world landscapes — the scenery is the star.",
+  "klingRules": "Never more than three characters, no group sprinting, at most four short lines per shot.",
+  "photoRule": "A photo is never a phone or a screen: Pixel frames the view with his hands, a small glowing card of light appears and flies away as a golden light-bird. No devices, no text."
+ },
+ "CANONICAL_WORLD": "WORLD (unchanged in every shot): a vast, breathtaking, near-photorealistic mountain wilderness, like real alpine nature filmed for a cinema documentary — snow-dusted granite peaks (two sharp twin peaks dominate the horizon), deep pine forests, a turquoise river in a rocky canyon, wildflower meadows, mist and real sunlight. Natural textures and realistic light, grand wide vistas. The characters are stylised Pixar-style 3D characters living in this realistic landscape. One long hiking day from sunrise to sunset. Warm, wondrous and safe — nothing scary, no violence.",
+ "keyframes": [
+  {
+   "id": "KF01",
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "frame": "Sunrise at a mountain trailhead: a grassy ridge with wildflowers in the foreground, a huge valley of pine forest below filled with morning mist, and two sharp snow-dusted twin peaks on the horizon catching pink-gold light. DAME NOBLE stands on the left pointing toward the twin peaks; PIXEL stands beside her on the right, backpack on, bouncing with excitement. Wide scenic shot, the characters fairly small in the landscape."
+  },
+  {
+   "id": "KF02",
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "frame": "Mid-morning. A long wooden rope bridge stretches across a deep rocky canyon with a turquoise river far below, pine-covered cliffs on both sides, the twin peaks beyond. DAME NOBLE walks ahead on the bridge, PIXEL a few steps behind her holding both rope rails, looking around in delight. Wide scenic shot from the side, the two characters small on the bridge."
+  },
+  {
+   "id": "KF03",
+   "onScreen": [
+    "GLITCH"
+   ],
+   "frame": "A rocky cliff edge high above the same canyon, the rope bridge small and far away in the background below with nobody on it. GLITCH stands in the foreground on the left, grinning, holding up a string of three small glowing golden cards of light like a fan of playing cards (the cards show only soft blurry mountain colours, no details, no writing). Bright late-morning sun."
+  },
+  {
+   "id": "KF04",
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "frame": "Early afternoon in a tall pine forest, golden sunbeams slanting through the trunks and mist, a soft path of pine needles. The path opens ahead onto a clearing where a huge white waterfall pours down a granite cliff into a clear pool. DAME NOBLE and PIXEL stand on the path in the foreground with their backs partly to the camera, looking at the waterfall."
+  },
+  {
+   "id": "KF05",
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "locationRef": "KF04",
+   "frame": "At the foot of the huge waterfall, spray and a faint rainbow in the afternoon sun. DAME NOBLE stands on wet rocks at the edge of the falling water, one arm pointing to a narrow rocky ledge that leads BEHIND the curtain of water. PIXEL stands next to her with both hands pressed firmly over his closed hoodie pocket, a determined look on his face."
+  },
+  {
+   "id": "KF06",
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "frame": "Inside a shallow rocky cave BEHIND the waterfall: the curtain of falling water fills the left half of the frame, glowing with daylight from outside. DAME NOBLE and PIXEL crouch on the right in the cool blue shadow of the cave, pressed against the rock, watching the water curtain, Dame Noble with one finger to her lips. Through the falling water a blurry round purple shape is faintly visible outside — only a soft blur."
+  },
+  {
+   "id": "KF07",
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "locationRef": "KF06",
+   "frame": "The same cave behind the waterfall, seen from deeper inside: DAME NOBLE and PIXEL now stand and walk away from the water curtain toward the far end of the cave on the right, where a round opening glows with warm golden sunset light. No purple shape outside any more."
+  },
+  {
+   "id": "KF08",
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "frame": "Golden sunset at a hidden alpine lake: perfectly still water mirroring the twin peaks, glowing orange-pink sky, pine trees and smooth boulders on the shore, wildflowers, a few fireflies. DAME NOBLE and PIXEL sit side by side on a boulder at the water's edge seen from behind and slightly to the side, Pixel's backpack beside him, both gazing at the view. Wide, breathtaking, peaceful."
+  }
+ ],
+ "shots": [
+  {
+   "n": 1,
+   "act": "Snap!",
+   "lesson": "Before you post: who are you sending it to?",
+   "start": "KF01",
+   "end": "KF02",
+   "continuesFrom": null,
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "action": "DAME NOBLE points at the twin peaks. PIXEL makes a frame with his fingers around the view and says his line — a small glowing golden card of light pops into his hands; he flicks it upward and it becomes a tiny golden light-bird that flies off over the valley. DAME NOBLE watches it go, eyebrow raised. They set off down the trail; the camera rises over the misty forest and glides forward to the rope bridge across the canyon, where the two of them are now walking, Pixel flicking another light-bird into the sky.",
+   "dialogue": [
+    {
+     "who": "DAME NOBLE",
+     "line": "The Hidden Lake is past those twin peaks. Only Knights know the way."
+    },
+    {
+     "who": "PIXEL",
+     "line": "Then everyone should see this view! Snap!"
+    },
+    {
+     "who": "DAME NOBLE",
+     "line": "Pixel, who are you sending those to?"
+    },
+    {
+     "who": "PIXEL",
+     "line": "Everyone! That's the fun part."
+    }
+   ],
+   "camera": "Wide sunrise vista, gentle push-in on the two, then a soaring aerial glide over the forest to the rope bridge.",
+   "fx": "Morning mist, sun rays, a glowing card of light turning into a golden light-bird.",
+   "sound": "Birdsong, wind in grass, a soft magical chime at each photo, distant river.",
+   "music": {
+    "text": "Bright, open-air adventure — strings and horns opening wide like a sunrise over mountains, a light skipping rhythm.",
+    "styles": [
+     "orchestral",
+     "adventure",
+     "uplifting",
+     "children's film",
+     "sweeping"
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "act": "The trail",
+   "lesson": "The background of a photo tells people where you are.",
+   "start": "KF02",
+   "end": "KF03",
+   "continuesFrom": 1,
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE",
+    "GLITCH"
+   ],
+   "action": "On the swaying rope bridge PIXEL lets go of one rope to frame the canyon with his fingers and sends another golden light-bird into the air; DAME NOBLE glances back and waves him onward, and the two walk off the far end of the bridge and out of sight. The camera leaves them and FOLLOWS the light-bird as it flutters up the canyon wall to a high cliff — where GLITCH snatches it out of the air. It turns back into a glowing card in his hand. He holds it up against the real horizon, matching the shape in the card to the real twin peaks, then adds it to a fan of other glowing cards and cackles.",
+   "dialogue": [
+    {
+     "who": "PIXEL",
+     "line": "Bridge photo! Snap!"
+    },
+    {
+     "who": "DAME NOBLE",
+     "line": "Eyes on the bridge, Pixel."
+    },
+    {
+     "who": "GLITCH",
+     "line": "Twin peaks. Rope bridge. He's drawing me a map!"
+    }
+   ],
+   "camera": "Side view of the bridge, then fly with the light-bird up the canyon wall to Glitch, ending on Glitch in the foreground with the empty bridge far below.",
+   "fx": "Golden light-bird, glowing cards, depth and haze in the canyon.",
+   "sound": "Creaking ropes, rushing river far below, wind, Glitch's cackle echoing.",
+   "music": {
+    "text": "The adventure theme continues, then a sneaky bassoon-and-pizzicato turn as the camera finds Glitch.",
+    "styles": [
+     "orchestral",
+     "adventure",
+     "sneaky",
+     "comic",
+     "children's film"
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "act": "Look behind us",
+   "lesson": "Photos one after another make a trail anyone can follow.",
+   "start": "KF04",
+   "end": "KF05",
+   "continuesFrom": null,
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "action": "In the sunlit pine forest DAME NOBLE stops and turns PIXEL gently around by the shoulder. Behind them, hanging in the air all the way back down the valley, his photos glow like a line of golden lanterns — and far below, a tiny purple dot is hopping from one to the next. PIXEL's grin fades as he understands. He raises his hands to frame the waterfall out of habit — stops — and presses both hands over his hoodie pocket instead. They hurry the last steps to the foot of the roaring waterfall, where DAME NOBLE points to a narrow ledge leading behind the falling water.",
+   "dialogue": [
+    {
+     "who": "DAME NOBLE",
+     "line": "Pixel. Look behind us."
+    },
+    {
+     "who": "PIXEL",
+     "line": "My photos. They make a line."
+    },
+    {
+     "who": "DAME NOBLE",
+     "line": "A line straight to us. Anyone can follow it."
+    },
+    {
+     "who": "PIXEL",
+     "line": "Then no more photos until we're home."
+    }
+   ],
+   "camera": "Close on the two among the trees, turn to reveal the line of glowing photos down the valley, then move with them to the waterfall.",
+   "fx": "God-rays through pines, a line of golden lights down the valley, waterfall spray and rainbow.",
+   "sound": "Forest hush, a woodpecker, then the growing roar of the waterfall.",
+   "music": {
+    "text": "The theme thins to a worried solo clarinet over tremolo strings as Pixel sees the trail, then quickens with purpose.",
+    "styles": [
+     "cinematic",
+     "suspense",
+     "light",
+     "children's film",
+     "orchestral"
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "act": "Behind the water",
+   "lesson": "No new photos, no trail.",
+   "start": "KF05",
+   "end": "KF06",
+   "continuesFrom": 3,
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE",
+    "GLITCH"
+   ],
+   "action": "DAME NOBLE and PIXEL edge along the wet ledge and slip behind the curtain of falling water into a shallow cave; the camera goes with them. They crouch in the shadow. Through the water a blurry round purple shape arrives outside: GLITCH, holding his fan of glowing cards, turning left and right, looking up at the empty sky for the next light-bird. None comes. His shoulders sag. Behind the water PIXEL and DAME NOBLE whisper, hands over their mouths to hold in their giggles, and Dame Noble puts a finger to her lips.",
+   "dialogue": [
+    {
+     "who": "GLITCH",
+     "line": "Where's the next picture? No pictures, no map!"
+    },
+    {
+     "who": "PIXEL",
+     "how": "whispering",
+     "line": "He was following my photos the whole time."
+    },
+    {
+     "who": "DAME NOBLE",
+     "how": "whispering",
+     "line": "And now there's nothing to follow."
+    }
+   ],
+   "camera": "Follow the two along the ledge through the spray into the cave, then hold from inside looking out through the water curtain.",
+   "fx": "Falling water glowing with daylight, spray, the blurry purple shape and its glowing cards seen through the water.",
+   "sound": "Thundering waterfall, muffled inside the cave; Glitch's voice muffled through the water; whispers close to the microphone.",
+   "music": {
+    "text": "Hold-your-breath hush — soft pizzicato and a single held note, with a comic sad trombone slide as Glitch gives up.",
+    "styles": [
+     "comic",
+     "suspense",
+     "minimal",
+     "children's film",
+     "orchestral"
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "act": "The Hidden Lake",
+   "lesson": null,
+   "start": "KF07",
+   "end": "KF08",
+   "continuesFrom": null,
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "action": "DAME NOBLE and PIXEL walk through the cave toward the glowing opening and step out into golden light. The camera pushes past them and rises to reveal the Hidden Lake: still water mirroring the twin peaks, the whole sky on fire with sunset. PIXEL stops dead with his mouth open, then runs to the shore with his arms out; DAME NOBLE follows smiling. They climb onto a boulder at the water's edge and sit side by side.",
+   "dialogue": [
+    {
+     "who": "PIXEL",
+     "line": "Whoa. The Hidden Lake."
+    },
+    {
+     "who": "DAME NOBLE",
+     "line": "Worth the walk?"
+    },
+    {
+     "who": "PIXEL",
+     "line": "Worth every step."
+    }
+   ],
+   "camera": "Out of the dark cave into light, a grand rising reveal over the lake, then settle behind the two on the boulder.",
+   "fx": "Sunset glow, perfect mirror reflections, fireflies beginning to rise.",
+   "sound": "The waterfall fading behind, gentle lapping water, evening birds, a soft breeze.",
+   "music": {
+    "text": "The adventure theme returns in full, broad and glowing — the big scenic reveal, strings and horns at their warmest.",
+    "styles": [
+     "orchestral",
+     "sweeping",
+     "triumphant",
+     "warm",
+     "children's film"
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "act": "This one I'm keeping",
+   "lesson": "Share after, not during — and with people you know.",
+   "start": "KF08",
+   "end": "KF08",
+   "continuesFrom": 5,
+   "onScreen": [
+    "PIXEL",
+    "DAME NOBLE"
+   ],
+   "action": "On the boulder PIXEL frames the lake with his fingers one more time. A glowing golden card appears in his hands. He looks at it, looks at the sky where the light-birds used to go — and instead unzips his backpack and tucks the card safely inside, patting the pocket. DAME NOBLE nudges him proudly with her shoulder. Fireflies rise around them and the first stars come out as the camera drifts slowly back and up, the two small figures and the mirror lake glowing in the last light.",
+   "dialogue": [
+    {
+     "who": "PIXEL",
+     "line": "Snap. This one I'm keeping till we're home."
+    },
+    {
+     "who": "DAME NOBLE",
+     "line": "And then?"
+    },
+    {
+     "who": "PIXEL",
+     "line": "Then I'll show my family. The people I know."
+    },
+    {
+     "who": "DAME NOBLE",
+     "line": "That's how a Knight shares."
+    }
+   ],
+   "camera": "Close two-shot from the side on the boulder, then a slow drift back and up to the wide lake view of the final frame.",
+   "fx": "A glowing card of light, fireflies, first stars, sunset reflections.",
+   "sound": "Quiet lake, crickets, a soft warm chime as the card goes into the backpack.",
+   "music": {
+    "text": "Gentle, satisfied ending — the theme on solo piano and soft strings, closing on a warm final chord.",
+    "styles": [
+     "orchestral",
+     "gentle",
+     "warm",
+     "children's film",
+     "peaceful"
+    ]
+   }
+  }
+ ],
+ "publish": {
+  "youtubeTitle": "The Hidden Lake | Online Safety Cartoon for Kids (Oversharing & Location Safety)",
+  "facebookTitle": "The Hidden Lake | Online Safety Cartoon for Kids",
+  "searchLine": "An online safety cartoon for kids about oversharing — how every photo you post can show a stranger exactly where you are, and why to share after, not during.",
+  "whatItIs": "The Hidden Lake is a 2½-minute animated adventure from Digital Safety Knights for children aged 6–12, free to watch and free to share with a classroom.",
+  "talkPrompt": "Ask at dinner: “If you posted a photo right now, what could someone work out about where you are?”",
+  "chapters": [
+   [
+    "0:00",
+    "The twin peaks"
+   ],
+   [
+    "0:25",
+    "The rope bridge"
+   ],
+   [
+    "0:50",
+    "A trail of photos"
+   ],
+   [
+    "1:15",
+    "Nothing left to follow"
+   ],
+   [
+    "1:40",
+    "The Hidden Lake"
+   ],
+   [
+    "2:05",
+    "How a Knight shares"
+   ]
+  ],
+  "hashtags": "#onlinesafety #oversharing #cartoonforkids",
+  "tags": [
+   "online safety for kids",
+   "cartoon for kids",
+   "oversharing online",
+   "adventure cartoon for kids",
+   "location sharing safety",
+   "animated short film",
+   "internet safety for kids",
+   "kids adventure",
+   "posting photos online safety",
+   "knight cartoon",
+   "stranger danger",
+   "3d animation",
+   "digital footprint for kids",
+   "how to talk to your kids about online safety",
+   "short film for kids",
+   "social media safety for kids",
+   "learning videos for kids",
+   "geotagging",
+   "digital safety knights"
+  ],
+  "instagramCaption": "Every photo you post leaves a trail. 📸 On the hike to The Hidden Lake, Pixel finds out someone purple has been following his pictures.\n\n🛡️ A free 2½-minute online safety film for kids about oversharing and location sharing.\n\nWhat kids learn:\n• The background of a photo shows where you are\n• Photos in a row make a trail anyone can follow\n• Share after, not during: at home, with people you know\n• Choosing not to post is a brave choice\n\nAsk at dinner: “If you posted a photo right now, what could someone work out about where you are?”\n\nFree films, quizzes and guides for families in English, Spanish, French and Turkish: digitalsafetyknights.org\n\nAnimation and music are AI-generated; the story and every safety message are written by our team.\n\n#onlinesafety #internetsafety #oversharing #cartoonforkids #parentingtips #digitalparenting #kidsanimation #onlinesafetyforkids",
+  "instagramCoverOffsetMs": 4000
+ }
+}
