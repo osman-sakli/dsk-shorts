@@ -692,6 +692,20 @@
     "prompt": "A warm 3D-animated short set in a cosy glowing game-room with a soft round camera-shaped lantern floating nearby, recording a glow instead of a lens. @Image1 is Sprout, a tiny child, visibly upset as an unseen voice keeps needling and poking, clearly trying to get a big reaction while the lantern hovers closer, eager to capture it. @Image2 is Sir Shieldy, a gold knight mascot, gently stepping between Sprout and the hovering lantern, saying warmly: \"Someone trying to upset you on purpose to film your reaction doesn't deserve one. You can mute, leave, and tell a grown-up — and recording you like that without asking is something you can report too.\" The lantern dims and drifts away, and Sprout breathes out, calm again. Soft warm lighting, gentle reassuring music. CRITICAL: render NO letters, NO words, NO numbers and NO writing anywhere in frame — no readable chat or captions anywhere. Bright, warm, kid-friendly, never scary. Vertical 9:16."
   },
   {
+    "id": "ai-060-secrets-told-to-a-chatbot-can-be-sold",
+    "title": "Secrets Told to a Chatbot Can Be Sold",
+    "title_tr": "Sohbet Robotuna Anlattığın Sır Satılabilir",
+    "title_es": "Lo que le cuentas a un chatbot se puede vender",
+    "audience": "kids",
+    "characters": [
+      "glitch",
+      "pixel",
+      "shieldy"
+    ],
+    "source": "NC Department of Justice, 30 Nov 2026: 42 attorneys general oppose the sale of Character.AI users' chat histories, including 2.1 million children's accounts, in the company's bankruptcy",
+    "prompt": "A playful 3D-animated short set inside a cosy attic treasure room glowing with warm lamplight, plain wooden shelves crammed with small padlocked diaries, heart-shaped lockets, music boxes and ribbon-tied bundles, bare timber walls and soft fairy lights. The whole video stays in close-up and medium close-up. Close-up on @Image1, Glitch, a round purple blob trickster, standing behind a plain wooden table, looking straight into the camera with a huge salesman's grin. In one stubby hand he proudly holds up a small plain pink diary with a dangling golden padlock; in the other he raises a tiny wooden gavel and bangs it down with a comic pop, and little glowing hearts and stars spill out of the diary into the air like secrets escaping. @Image2 is Pixel, a kid, popping up in front of the table, gasping and pointing — that is Pixel's own diary. @Image3 is Sir Shieldy, a gold knight, stepping in, gently lifting the diary out of Glitch's hand and giving it back to Pixel, speaking warmly to camera: \"A chatbot keeps everything you tell it — and what is kept can be sold. Share your secrets with people, not apps.\" Pixel hugs the diary; Glitch's gavel droops and he deflates with a sheepish shrug, caught out, funny rather than menacing. Snappy comic timing, bouncy mischievous music. CRITICAL: render NO letters, NO words, NO numbers, NO symbols and NO writing anywhere in frame — absolutely no signs, no banners, no chalkboards, no posters, no paper notes, no labels, no price tags, no dollar signs, no cash register, no phones, no screens; every surface is plain wood, fabric or metal, and the diary cover and pages are blank with only soft colour and light. Bright, warm, kid-friendly, never scary. Vertical 9:16."
+  },
+  {
     "id": "ai-055-a-game-name-can-lead-home",
     "title": "A Game Name Can Lead Home",
     "title_tr": "Oyun İsmi Evine Kadar Götürebilir",
